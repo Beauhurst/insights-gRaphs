@@ -1,0 +1,33 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+.Renviron
+.Rprofile
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# This repo is public: no secrets and no data, ever
+.env
+.envrc
+secrets/
+*.key
+*.pem
+credentials*
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.rds
+*.RDS
+output/
+outputs/
+*.zip
